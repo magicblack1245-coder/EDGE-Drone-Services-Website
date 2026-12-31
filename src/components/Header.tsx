@@ -38,7 +38,7 @@ export default function Header() {
     >
       <div className="mx-auto flex h-20 max-w-[1500px] items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link to="/" className="flex items-center gap-3" aria-label="EDGE Drone Services home">
-          <Logo className="h-11 w-auto" dark />
+          <Logo className="h-12 w-12" dark />
         </Link>
 
         <nav className="hidden items-center gap-8 lg:flex" aria-label="Main navigation">

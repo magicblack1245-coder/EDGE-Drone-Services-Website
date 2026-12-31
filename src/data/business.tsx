@@ -22,49 +22,18 @@ export interface LogoProps {
   dark?: boolean;
 }
 
-export function Logo({ className = 'h-12', dark = false }: LogoProps) {
-  const main = dark ? '#080808' : '#FFFFFF';
+export function Logo({ className = 'h-12 w-12', dark = false }: LogoProps) {
   return (
-    <svg
-      viewBox="0 0 300 90"
-      className={className}
+    <span
+      className={`relative inline-block aspect-square overflow-hidden ${className}`}
       role="img"
       aria-label="EDGE Drone Services logo"
-      fill="none"
     >
-      <g stroke={main} strokeWidth="4" strokeLinecap="round">
-        <line x1="32" y1="18" x2="52" y2="34" />
-        <line x1="98" y1="18" x2="78" y2="34" />
-        <line x1="32" y1="66" x2="52" y2="50" />
-        <line x1="98" y1="66" x2="78" y2="50" />
-      </g>
-      <circle cx="28" cy="14" r="10" stroke={main} strokeWidth="4" fill="none" />
-      <circle cx="102" cy="14" r="10" stroke={main} strokeWidth="4" fill="none" />
-      <circle cx="28" cy="70" r="10" stroke={main} strokeWidth="4" fill="none" />
-      <circle cx="102" cy="70" r="10" stroke={main} strokeWidth="4" fill="none" />
-      <rect x="50" y="34" width="30" height="16" rx="3" fill={main} />
-      <text
-        x="126"
-        y="42"
-        fontFamily="Archivo, sans-serif"
-        fontWeight="800"
-        fontSize="30"
-        fill={main}
-        letterSpacing="1"
-      >
-        EDGE
-      </text>
-      <text
-        x="126"
-        y="64"
-        fontFamily="Inter, sans-serif"
-        fontWeight="600"
-        fontSize="14"
-        fill={main}
-        letterSpacing="4"
-      >
-        DRONE SERVICES
-      </text>
-    </svg>
+      <img
+        src="https://cdn.builder.io/api/v1/image/assets%2F4140589c1b7b4aa4a21043cea2bafe4f%2F98ec69f32f2e4aae92db47d64bd225e3?format=webp&width=800&height=1200"
+        alt=""
+        className={`absolute left-1/2 top-1/2 h-[220%] w-[220%] max-w-none -translate-x-1/2 -translate-y-1/2 object-cover ${dark ? 'mix-blend-multiply' : 'mix-blend-screen invert'}`}
+      />
+    </span>
   );
 }

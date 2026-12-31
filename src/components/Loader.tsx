@@ -45,7 +45,7 @@ export default function Loader() {
     >
       <div className="tech-grid absolute inset-0 opacity-40" />
       <div ref={droneRef} className="relative z-10 flex flex-col items-center">
-        <Logo className="h-20 w-auto" />
+        <Logo className="h-24 w-24" />
         <p className="mt-6 font-display text-xs font-semibold uppercase tracking-[0.4em] text-silver">
           Precision From Above
         </p>

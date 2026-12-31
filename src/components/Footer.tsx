@@ -10,7 +10,7 @@ export default function Footer() {
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-1">
             <div className="inline-block bg-ink p-2">
-              <Logo className="h-16 w-auto" />
+              <Logo className="h-24 w-24" />
             </div>
             <p className="mt-6 max-w-xs text-sm leading-relaxed text-silver/80">
               Precision drone services for agriculture and construction throughout Colorado and
