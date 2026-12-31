@@ -41,7 +41,7 @@ export default function PageHero({
   }, []);
 
   return (
-    <section className="relative flex min-h-[62vh] items-end overflow-hidden bg-ink pb-16 pt-32">
+    <section className="relative mx-3 mt-3 flex min-h-[60vh] items-end overflow-hidden rounded-[30px] bg-ink pb-16 pt-32 sm:mx-5 lg:mx-6">
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url(${image})` }}
@@ -52,7 +52,7 @@ export default function PageHero({
 
       <div
         ref={orbitRef}
-        className="pointer-events-none absolute right-[8%] top-[18%] hidden h-40 w-40 md:block"
+        className="pointer-events-none absolute right-[8%] top-[18%] hidden h-40 w-40"
         aria-hidden="true"
       >
         <div className="absolute inset-0 rounded-full border border-white/25" />
@@ -73,7 +73,7 @@ export default function PageHero({
         </nav>
         <h1
           ref={titleRef}
-          className="max-w-3xl font-display text-4xl font-extrabold leading-[1.1] text-white opacity-0 sm:text-5xl lg:text-6xl"
+          className="max-w-4xl font-display text-5xl font-medium leading-[1] tracking-[-0.05em] text-white opacity-0 sm:text-6xl lg:text-7xl"
         >
           {title}
         </h1>

@@ -108,7 +108,7 @@ export default function App() {
         <div className="flex min-h-screen flex-col bg-white">
           <Loader />
           <Header />
-          <main className="flex-1">
+          <main className="flex-1 pt-20">
             <ChevronTransition>
               <Routes>
                 <Route path="/" element={<Home />} />

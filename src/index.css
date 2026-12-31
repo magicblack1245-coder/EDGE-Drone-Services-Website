@@ -37,12 +37,8 @@ h1, h2, h3, h4, h5, h6, .font-display {
   color: #ffffff;
 }
 
-/* Technical grid pattern */
 .tech-grid {
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
-  background-size: 48px 48px;
+  background-image: none;
 }
 
 .tech-grid-dark {

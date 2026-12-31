@@ -7,9 +7,9 @@ import Faq from '@/components/Faq';
 import { BUSINESS } from '@/data/business';
 
 const inputClasses =
-  'w-full border border-silver bg-white px-4 py-3 text-sm text-ink placeholder:text-charcoal/40 outline-none transition-colors focus:border-ink focus:ring-1 focus:ring-ink';
+  'w-full rounded-2xl border border-silver bg-white px-4 py-3 text-sm text-ink placeholder:text-charcoal/40 outline-none transition-colors focus:border-ink focus:ring-1 focus:ring-ink';
 
-const labelClasses = 'mb-2 block font-display text-xs font-semibold uppercase tracking-wider text-charcoal';
+const labelClasses = 'mb-2 block font-display text-sm font-medium text-charcoal';
 
 interface FormState {
   fullName: string;
@@ -121,38 +121,38 @@ export default function Contact() {
       />
 
       {/* Contact details + form */}
-      <section className="bg-white py-20 lg:py-28">
-        <div className="mx-auto grid max-w-7xl gap-14 px-4 sm:px-6 lg:grid-cols-[1fr_1.4fr] lg:gap-20 lg:px-8">
+      <section className="bg-mist py-20 lg:py-32">
+        <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-[1fr_1.4fr] lg:gap-14 lg:px-8">
           <Reveal>
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-charcoal/60">
+            <p className="mb-5 inline-block rounded-full border border-silver bg-white px-4 py-1.5 text-xs font-medium text-charcoal/70">
               Get In Touch
             </p>
-            <h2 className="font-display text-3xl font-bold text-ink sm:text-4xl">
+            <h2 className="font-display text-3xl font-medium leading-tight text-ink sm:text-4xl lg:text-5xl">
               We Are Ready to Hear About Your Project
             </h2>
-            <ul className="mt-10 space-y-6">
-              <li className="border border-silver/70 p-6">
-                <p className="text-xs font-semibold uppercase tracking-wider text-charcoal/55">Business</p>
-                <p className="mt-2 font-display text-lg font-bold text-ink">{BUSINESS.name}</p>
+            <ul className="mt-10 space-y-4">
+              <li className="break-words rounded-[1.75rem] bg-white p-6">
+                <p className="text-xs font-medium text-charcoal/70">Business</p>
+                <p className="mt-2 font-display text-base font-medium text-ink sm:text-lg">{BUSINESS.name}</p>
               </li>
-              <li className="border border-silver/70 p-6">
-                <p className="text-xs font-semibold uppercase tracking-wider text-charcoal/55">Location</p>
-                <a href="https://www.google.com/maps/place/Colorado" target="_blank" rel="noopener noreferrer" className="mt-2 flex items-center gap-3 font-display text-lg font-bold text-ink transition-colors hover:text-charcoal">
-                  <MapPin className="h-5 w-5" strokeWidth={2.2} />
+              <li className="break-words rounded-[1.75rem] bg-white p-6">
+                <p className="text-xs font-medium text-charcoal/70">Location</p>
+                <a href="https://www.google.com/maps/place/Colorado" target="_blank" rel="noopener noreferrer" className="mt-2 flex items-center gap-3 font-display text-base font-medium text-ink sm:text-lg transition-colors hover:text-charcoal">
+                  <MapPin className="h-5 w-5 shrink-0" strokeWidth={2} />
                   {BUSINESS.location}
                 </a>
               </li>
-              <li className="border border-silver/70 p-6">
-                <p className="text-xs font-semibold uppercase tracking-wider text-charcoal/55">Phone</p>
-                <a href={BUSINESS.phoneLink} className="mt-2 flex items-center gap-3 font-display text-lg font-bold text-ink transition-colors hover:text-charcoal">
-                  <Phone className="h-5 w-5" strokeWidth={2.2} />
+              <li className="break-words rounded-[1.75rem] bg-white p-6">
+                <p className="text-xs font-medium text-charcoal/70">Phone</p>
+                <a href={BUSINESS.phoneLink} className="mt-2 flex items-center gap-3 font-display text-base font-medium text-ink sm:text-lg transition-colors hover:text-charcoal">
+                  <Phone className="h-5 w-5 shrink-0" strokeWidth={2} />
                   {BUSINESS.phone}
                 </a>
               </li>
-              <li className="border border-silver/70 p-6">
-                <p className="text-xs font-semibold uppercase tracking-wider text-charcoal/55">Email</p>
-                <a href={BUSINESS.emailLink} className="mt-2 flex items-center gap-3 font-display text-lg font-bold text-ink transition-colors hover:text-charcoal">
-                  <Mail className="h-5 w-5" strokeWidth={2.2} />
+              <li className="break-words rounded-[1.75rem] bg-white p-6">
+                <p className="text-xs font-medium text-charcoal/70">Email</p>
+                <a href={BUSINESS.emailLink} className="mt-2 flex items-center gap-3 font-display text-base font-medium text-ink sm:text-lg transition-colors hover:text-charcoal">
+                  <Mail className="h-5 w-5 shrink-0" strokeWidth={2} />
                   {BUSINESS.email}
                 </a>
               </li>
@@ -161,9 +161,9 @@ export default function Contact() {
 
           <Reveal delay={120}>
             {submitted ? (
-              <div className="flex h-full flex-col items-center justify-center border border-silver/70 bg-mist p-12 text-center">
+              <div className="flex h-full flex-col items-center justify-center rounded-[2rem] bg-white p-8 sm:p-12 lg:rounded-[2.5rem] text-center">
                 <CheckCircle2 className="h-16 w-16 text-ink" strokeWidth={1.5} />
-                <h3 className="mt-6 font-display text-2xl font-bold text-ink">Inquiry Ready to Send</h3>
+                <h3 className="mt-6 font-display text-2xl font-medium text-ink">Inquiry Ready to Send</h3>
                 <p className="mt-3 max-w-md text-sm leading-relaxed text-charcoal/70">
                   Thank you, {form.fullName.split(' ')[0]}. Your email client has been opened with
                   your project inquiry addressed to {BUSINESS.email}. If it did not open
@@ -175,13 +175,13 @@ export default function Contact() {
                     setForm(initialForm);
                     setSubmitted(false);
                   }}
-                  className="mt-8 border-2 border-ink px-6 py-3 font-display text-sm font-semibold uppercase tracking-wide text-ink transition-all hover:bg-ink hover:text-white"
+                  className="mt-8 rounded-full border border-ink px-7 py-3 font-display text-sm font-medium text-ink transition-all hover:bg-ink hover:text-white"
                 >
                   Send Another Inquiry
                 </button>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} noValidate className="border border-silver/70 bg-mist p-6 sm:p-10">
+              <form onSubmit={handleSubmit} noValidate className="rounded-[2rem] bg-white p-6 sm:p-10 lg:rounded-[2.5rem]">
                 <div className="grid gap-6 sm:grid-cols-2">
                   <div>
                     <label htmlFor="fullName" className={labelClasses}>Full Name *</label>
@@ -248,7 +248,7 @@ export default function Contact() {
                 </div>
                 <button
                   type="submit"
-                  className="mt-8 flex w-full items-center justify-center gap-2 bg-ink px-8 py-4 font-display text-sm font-semibold uppercase tracking-wide text-white transition-all duration-200 hover:scale-[1.01] hover:bg-charcoal sm:w-auto"
+                  className="mt-8 flex w-full items-center justify-center gap-2 rounded-full bg-ink px-8 py-4 font-display text-sm font-medium text-white transition-all duration-200 hover:scale-[1.01] hover:bg-charcoal sm:w-auto"
                 >
                   <Send className="h-4 w-4" strokeWidth={2.2} />
                   Send Project Inquiry
@@ -260,13 +260,13 @@ export default function Contact() {
       </section>
 
       {/* Service area + map */}
-      <section className="bg-mist py-20 lg:py-28">
+      <section className="bg-white py-20 lg:py-32">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal className="mx-auto max-w-2xl text-center">
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-charcoal/60">
+          <Reveal className="mx-auto max-w-3xl text-center">
+            <p className="mb-5 inline-block rounded-full border border-silver bg-white px-4 py-1.5 text-xs font-medium text-charcoal/70">
               Service Area
             </p>
-            <h2 className="font-display text-3xl font-bold text-ink sm:text-4xl">
+            <h2 className="font-display text-3xl font-medium leading-tight text-ink sm:text-4xl lg:text-5xl">
               {BUSINESS.serviceArea}
             </h2>
             <p className="mt-5 text-base leading-relaxed text-charcoal/75">
@@ -274,13 +274,13 @@ export default function Contact() {
               beyond. Contact us to discuss your project location and service requirements.
             </p>
           </Reveal>
-          <Reveal delay={120} className="mt-12 overflow-hidden border border-silver/70">
+          <Reveal delay={120} className="isolate mt-12 overflow-hidden rounded-[2rem] bg-mist lg:rounded-[2.5rem]">
             <iframe
               title="EDGE Drone Services service area map — Colorado"
               src="https://www.google.com/maps?q=Colorado,USA&output=embed"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              className="h-[420px] w-full border-0 grayscale-[35%]"
+              className="block h-[420px] w-full border-0 grayscale-[35%]"
               allowFullScreen
             />
           </Reveal>
@@ -288,13 +288,13 @@ export default function Contact() {
       </section>
 
       {/* FAQ */}
-      <section className="bg-white py-20 lg:py-28">
+      <section className="bg-mist py-20 lg:py-32">
         <div className="mx-auto max-w-3xl px-4 sm:px-6">
           <Reveal className="mb-12 text-center">
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-charcoal/60">
+            <p className="mb-5 inline-block rounded-full border border-silver bg-white px-4 py-1.5 text-xs font-medium text-charcoal/70">
               FAQ
             </p>
-            <h2 className="font-display text-3xl font-bold text-ink sm:text-4xl">
+            <h2 className="font-display text-3xl font-medium leading-tight text-ink sm:text-4xl lg:text-5xl">
               Contact &amp; Scheduling Questions
             </h2>
           </Reveal>
