@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
-import { Crosshair, ShieldCheck, Clock, BarChart3, Handshake, ChevronRight, Sprout, HardHat } from 'lucide-react';
+import { Crosshair, ShieldCheck, Clock, Handshake, ChevronRight, Sprout, HardHat } from 'lucide-react';
 import PageHero from '@/components/PageHero';
 import Reveal from '@/components/Reveal';
 import Faq from '@/components/Faq';
@@ -68,13 +68,13 @@ export default function About() {
       />
 
       {/* Intro */}
-      <section className="bg-white py-20 lg:py-28">
+      <section className="bg-white py-20 lg:py-32">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
           <Reveal>
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-charcoal/60">
+            <p className="mb-5 inline-block rounded-full border border-silver bg-white px-4 py-1.5 text-xs font-medium text-charcoal/70">
               Who We Are
             </p>
-            <h2 className="font-display text-3xl font-bold leading-tight text-ink sm:text-4xl">
+            <h2 className="font-display text-3xl font-medium leading-tight text-ink sm:text-4xl lg:text-5xl">
               Colorado-Based. Agriculture &amp; Construction Focused.
             </h2>
             <p className="mt-6 text-base leading-relaxed text-charcoal/75 sm:text-lg">
@@ -93,20 +93,20 @@ export default function About() {
             <ParallaxImage
               src="/images/cowboy-ranch.jpg"
               alt="A rancher on horseback overlooking cattle on rural rangeland."
-              className="aspect-[4/3] w-full"
+              className="isolate aspect-[4/3] w-full rounded-[2rem] lg:rounded-[2.5rem]"
             />
           </Reveal>
         </div>
       </section>
 
       {/* Approach */}
-      <section className="bg-mist py-20 lg:py-28">
+      <section className="bg-mist py-20 lg:py-32">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal className="mx-auto max-w-2xl text-center">
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-charcoal/60">
+          <Reveal className="mx-auto max-w-3xl text-center">
+            <p className="mb-5 inline-block rounded-full border border-silver bg-white px-4 py-1.5 text-xs font-medium text-charcoal/70">
               Our Approach
             </p>
-            <h2 className="font-display text-3xl font-bold text-ink sm:text-4xl">
+            <h2 className="font-display text-3xl font-medium leading-tight text-ink sm:text-4xl lg:text-5xl">
               How We Work With Every Client
             </h2>
           </Reveal>
@@ -115,12 +115,12 @@ export default function About() {
               <Reveal
                 key={item.title}
                 delay={i * 70}
-                className="group border border-silver/70 bg-white p-8 transition-all duration-300 hover:border-ink hover:shadow-[0_8px_30px_rgba(8,8,8,0.08)]"
+                className="group rounded-[2rem] bg-white p-8 transition-all duration-300 hover:shadow-[0_20px_50px_rgba(8,8,8,0.08)] sm:p-10"
               >
-                <div className="flex h-12 w-12 items-center justify-center bg-ink">
+                <div className="flex h-12 w-12 items-center justify-center rounded-full bg-ink">
                   <item.icon className="h-5 w-5 text-white" strokeWidth={2} />
                 </div>
-                <h3 className="mt-6 font-display text-lg font-bold text-ink">{item.title}</h3>
+                <h3 className="mt-6 font-display text-xl font-medium text-ink">{item.title}</h3>
                 <p className="mt-3 text-sm leading-relaxed text-charcoal/70">{item.text}</p>
               </Reveal>
             ))}
@@ -129,7 +129,8 @@ export default function About() {
       </section>
 
       {/* Mission */}
-      <section className="relative overflow-hidden bg-ink py-20 lg:py-28">
+      <section className="bg-white px-3 py-3 sm:px-6 sm:py-6">
+        <div className="relative isolate mx-auto max-w-[90rem] overflow-hidden rounded-[2rem] bg-ink py-24 lg:rounded-[2.5rem] lg:py-36">
         <div className="tech-grid absolute inset-0 opacity-30" />
         <div
           className="absolute inset-0 bg-cover bg-center opacity-15"
@@ -137,10 +138,10 @@ export default function About() {
           aria-hidden="true"
         />
         <Reveal className="relative mx-auto max-w-3xl px-4 text-center sm:px-6">
-          <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-silver/70">
+          <p className="mb-5 inline-block rounded-full border border-white/25 bg-white/10 px-4 py-1.5 text-xs font-medium text-white">
             Our Mission
           </p>
-          <h2 className="font-display text-3xl font-bold text-white sm:text-4xl lg:text-5xl">
+          <h2 className="font-display text-3xl font-medium leading-tight text-white sm:text-4xl lg:text-5xl">
             Helping Clients See More. Decide Smarter.
           </h2>
           <p className="mt-6 text-base leading-relaxed text-silver/85 sm:text-lg">
@@ -149,33 +150,34 @@ export default function About() {
             compliance, and dependable client relationships.
           </p>
         </Reveal>
+        </div>
       </section>
 
       {/* Industries */}
-      <section className="bg-white py-20 lg:py-28">
+      <section className="bg-white py-20 lg:py-32">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal className="mx-auto max-w-2xl text-center">
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-charcoal/60">
+          <Reveal className="mx-auto max-w-3xl text-center">
+            <p className="mb-5 inline-block rounded-full border border-silver bg-white px-4 py-1.5 text-xs font-medium text-charcoal/70">
               Industries We Serve
             </p>
-            <h2 className="font-display text-3xl font-bold text-ink sm:text-4xl">
+            <h2 className="font-display text-3xl font-medium leading-tight text-ink sm:text-4xl lg:text-5xl">
               Focused on the Industries That Feed and Build
             </h2>
           </Reveal>
           <div className="mt-14 grid gap-8 lg:grid-cols-2">
-            <Reveal className="group overflow-hidden border border-silver/70">
-              <div className="overflow-hidden">
+            <Reveal className="group rounded-[2rem] bg-mist p-3 lg:rounded-[2.5rem]">
+              <div className="isolate overflow-hidden rounded-[1.5rem] lg:rounded-[2rem]">
                 <img
                   src="/images/cattle-hillside.jpg"
                   alt="Aerial view of cattle grazing on a grassy hillside with mountains behind."
                   loading="lazy"
-                  className="h-72 w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="h-72 w-full sm:h-96 object-cover transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
-              <div className="p-8">
+              <div className="px-5 py-7 sm:px-7">
                 <div className="flex items-center gap-3">
                   <Sprout className="h-5 w-5 text-ink" strokeWidth={2.2} />
-                  <h3 className="font-display text-xl font-bold text-ink">Agriculture</h3>
+                  <h3 className="font-display text-2xl font-medium text-ink">Agriculture</h3>
                 </div>
                 <p className="mt-3 text-sm leading-relaxed text-charcoal/70">
                   Ranchers, grain producers, and row crop growers — gaining a clearer view of
@@ -183,25 +185,25 @@ export default function About() {
                 </p>
                 <Link
                   to="/agriculture"
-                  className="mt-5 inline-flex items-center gap-2 font-display text-sm font-semibold uppercase tracking-wide text-ink underline-offset-4 transition-all hover:gap-3 hover:underline"
+                  className="mt-6 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-display text-sm font-medium text-ink transition-all hover:gap-3 hover:bg-ink hover:text-white"
                 >
                   Agriculture Services <ChevronRight className="h-4 w-4" />
                 </Link>
               </div>
             </Reveal>
-            <Reveal delay={120} className="group overflow-hidden border border-silver/70">
-              <div className="overflow-hidden">
+            <Reveal delay={120} className="group rounded-[2rem] bg-mist p-3 lg:rounded-[2.5rem]">
+              <div className="isolate overflow-hidden rounded-[1.5rem] lg:rounded-[2rem]">
                 <img
                   src="/images/excavator-pit.jpg"
                   alt="Aerial view of an excavator working on a construction development site."
                   loading="lazy"
-                  className="h-72 w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  className="h-72 w-full sm:h-96 object-cover transition-transform duration-700 group-hover:scale-105"
                 />
               </div>
-              <div className="p-8">
+              <div className="px-5 py-7 sm:px-7">
                 <div className="flex items-center gap-3">
                   <HardHat className="h-5 w-5 text-ink" strokeWidth={2.2} />
-                  <h3 className="font-display text-xl font-bold text-ink">Construction</h3>
+                  <h3 className="font-display text-2xl font-medium text-ink">Construction</h3>
                 </div>
                 <p className="mt-3 text-sm leading-relaxed text-charcoal/70">
                   Construction professionals and project teams — keeping projects visible,
@@ -209,7 +211,7 @@ export default function About() {
                 </p>
                 <Link
                   to="/construction"
-                  className="mt-5 inline-flex items-center gap-2 font-display text-sm font-semibold uppercase tracking-wide text-ink underline-offset-4 transition-all hover:gap-3 hover:underline"
+                  className="mt-6 inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-display text-sm font-medium text-ink transition-all hover:gap-3 hover:bg-ink hover:text-white"
                 >
                   Construction Services <ChevronRight className="h-4 w-4" />
                 </Link>
@@ -219,7 +221,7 @@ export default function About() {
           <Reveal className="mt-14 text-center">
             <Link
               to="/contact"
-              className="inline-block bg-ink px-10 py-4 font-display text-sm font-semibold uppercase tracking-wide text-white transition-all duration-200 hover:scale-[1.03] hover:bg-charcoal"
+              className="inline-block rounded-full bg-ink px-10 py-4 font-display text-sm font-medium text-white transition-all duration-200 hover:scale-[1.03] hover:bg-charcoal"
             >
               Let&apos;s Work Together
             </Link>
@@ -228,13 +230,13 @@ export default function About() {
       </section>
 
       {/* FAQ */}
-      <section className="bg-mist py-20 lg:py-28">
+      <section className="bg-mist py-20 lg:py-32">
         <div className="mx-auto max-w-3xl px-4 sm:px-6">
           <Reveal className="mb-12 text-center">
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-charcoal/60">
+            <p className="mb-5 inline-block rounded-full border border-silver bg-white px-4 py-1.5 text-xs font-medium text-charcoal/70">
               FAQ
             </p>
-            <h2 className="font-display text-3xl font-bold text-ink sm:text-4xl">
+            <h2 className="font-display text-3xl font-medium leading-tight text-ink sm:text-4xl lg:text-5xl">
               Frequently Asked Questions
             </h2>
           </Reveal>

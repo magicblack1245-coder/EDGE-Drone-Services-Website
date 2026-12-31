@@ -10,7 +10,7 @@ export default function FinalCta({
   text: string;
 }) {
   return (
-    <section className="relative overflow-hidden bg-ink py-24">
+    <section className="relative mx-3 mb-4 overflow-hidden rounded-[30px] bg-ink py-24 sm:mx-5 lg:mx-6">
       <div className="tech-grid absolute inset-0 opacity-40" />
       <div
         className="absolute inset-0 bg-cover bg-center opacity-20"
@@ -28,14 +28,14 @@ export default function FinalCta({
         <div className="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
           <a
             href={BUSINESS.phoneLink}
-            className="flex w-full items-center justify-center gap-2 border-2 border-white bg-white px-8 py-4 font-display text-sm font-semibold uppercase tracking-wide text-ink transition-all duration-200 hover:bg-transparent hover:text-white sm:w-auto"
+            className="flex w-full items-center justify-center gap-2 rounded-full border border-white bg-white px-8 py-4 font-display text-sm font-semibold text-ink transition-all duration-200 hover:bg-transparent hover:text-white sm:w-auto"
           >
             <Phone className="h-4 w-4" strokeWidth={2.4} />
             Call {BUSINESS.phone}
           </a>
           <Link
             to="/contact"
-            className="w-full border-2 border-white px-8 py-4 font-display text-sm font-semibold uppercase tracking-wide text-white transition-all duration-200 hover:bg-white hover:text-ink sm:w-auto"
+            className="w-full rounded-full border border-white px-8 py-4 font-display text-sm font-semibold text-white transition-all duration-200 hover:bg-white hover:text-ink sm:w-auto"
           >
             Request a Consultation
           </Link>

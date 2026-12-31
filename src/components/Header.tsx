@@ -34,11 +34,11 @@ export default function Header() {
         scrolled
           ? 'bg-white/95 shadow-[0_4px_24px_rgba(8,8,8,0.08)] backdrop-blur-md'
           : 'bg-white'
-      } border-b border-silver/60`}
+      } border-b border-silver/30`}
     >
-      <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-20 max-w-[1500px] items-center justify-between px-4 sm:px-6 lg:px-8">
         <Link to="/" className="flex items-center gap-3" aria-label="EDGE Drone Services home">
-          <Logo className="h-11 w-auto" dark />
+          <Logo className="h-12 w-12" dark />
         </Link>
 
         <nav className="hidden items-center gap-8 lg:flex" aria-label="Main navigation">
@@ -47,7 +47,7 @@ export default function Header() {
               key={link.path}
               to={link.path}
               className={({ isActive }) =>
-                `relative font-display text-sm font-semibold uppercase tracking-wide transition-colors duration-200 hover:text-ink ${
+                `relative font-display text-sm font-medium transition-colors duration-200 hover:text-ink ${
                   isActive ? 'text-ink' : 'text-charcoal/60'
                 }`
               }
@@ -76,7 +76,7 @@ export default function Header() {
           </a>
           <Link
             to="/contact"
-            className="group relative overflow-hidden bg-ink px-6 py-3 font-display text-sm font-semibold uppercase tracking-wide text-white transition-transform duration-200 hover:scale-[1.03] active:scale-[0.98]"
+            className="group relative overflow-hidden rounded-full bg-ink px-6 py-3 font-display text-sm font-semibold text-white transition-transform duration-200 hover:scale-[1.03] active:scale-[0.98]"
           >
             <span className="relative z-10">Request a Consultation</span>
             <span className="absolute inset-0 -translate-x-full bg-charcoal transition-transform duration-300 group-hover:translate-x-0" />
@@ -87,7 +87,7 @@ export default function Header() {
           <a
             href={BUSINESS.phoneLink}
             aria-label={`Call ${BUSINESS.phone}`}
-            className="flex h-11 w-11 items-center justify-center border border-silver text-ink transition-colors hover:bg-mist"
+            className="flex h-11 w-11 items-center justify-center rounded-full border border-silver text-ink transition-colors hover:bg-mist"
           >
             <Phone className="h-5 w-5" strokeWidth={2.2} />
           </a>
@@ -95,7 +95,7 @@ export default function Header() {
             onClick={() => setOpen(!open)}
             aria-label={open ? 'Close menu' : 'Open menu'}
             aria-expanded={open}
-            className="flex h-11 w-11 items-center justify-center border border-silver text-ink transition-colors hover:bg-mist"
+            className="flex h-11 w-11 items-center justify-center rounded-full border border-silver text-ink transition-colors hover:bg-mist"
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -115,7 +115,7 @@ export default function Header() {
                 to={link.path}
                 style={{ transitionDelay: open ? `${i * 50}ms` : '0ms' }}
                 className={({ isActive }) =>
-                  `border-b border-silver/60 py-4 font-display text-2xl font-bold uppercase tracking-wide transition-all duration-300 ${
+                  `border-b border-silver/60 py-4 font-display text-2xl font-medium transition-all duration-300 ${
                     open ? 'translate-x-0 opacity-100' : 'translate-x-6 opacity-0'
                   } ${isActive ? 'text-ink' : 'text-charcoal/60'}`
                 }
@@ -127,13 +127,13 @@ export default function Header() {
           <div className="flex flex-col gap-3">
             <Link
               to="/contact"
-              className="bg-ink px-6 py-4 text-center font-display text-sm font-semibold uppercase tracking-wide text-white"
+              className="rounded-full bg-ink px-6 py-4 text-center font-display text-sm font-semibold text-white"
             >
               Request a Consultation
             </Link>
             <a
               href={BUSINESS.phoneLink}
-              className="flex items-center justify-center gap-2 border border-ink px-6 py-4 font-display text-sm font-semibold uppercase tracking-wide text-ink"
+              className="flex items-center justify-center gap-2 rounded-full border border-ink px-6 py-4 font-display text-sm font-semibold text-ink"
             >
               <Phone className="h-4 w-4" strokeWidth={2.2} />
               {BUSINESS.phone}

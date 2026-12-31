@@ -45,7 +45,7 @@ export default function ParallaxImage({
   }, [speed]);
 
   return (
-    <div ref={wrapRef} className={`overflow-hidden ${className}`}>
+    <div ref={wrapRef} className={`overflow-hidden rounded-[28px] ${className}`}>
       <img
         ref={imgRef}
         src={src}

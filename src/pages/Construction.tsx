@@ -87,38 +87,38 @@ export default function Construction() {
       />
 
       {/* Services */}
-      <section className="bg-white py-20 lg:py-28">
+      <section className="bg-mist py-20 lg:py-32">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal className="mx-auto max-w-2xl text-center">
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-charcoal/60">
+          <Reveal className="mx-auto max-w-3xl text-center">
+            <p className="mb-5 inline-block rounded-full border border-silver bg-white px-4 py-1.5 text-xs font-medium text-charcoal/70">
               Construction Drone Services
             </p>
-            <h2 className="font-display text-3xl font-bold text-ink sm:text-4xl">
+            <h2 className="font-display text-3xl font-medium leading-tight text-ink sm:text-4xl lg:text-5xl">
               Keep Your Project Visible From Groundbreak to Completion
             </h2>
           </Reveal>
-          <div className="mt-16 space-y-20 lg:space-y-24">
+          <div className="mt-14 space-y-6 lg:space-y-8">
             {SERVICES.map((s, i) => (
               <div
                 key={s.title}
-                className={`grid items-center gap-10 lg:grid-cols-2 lg:gap-16 ${
+                className={`grid items-center gap-4 rounded-[2rem] bg-white p-3 lg:grid-cols-2 lg:gap-12 lg:rounded-[2.5rem] lg:p-4 ${
                   i % 2 === 1 ? 'lg:[&>*:first-child]:order-2' : ''
                 }`}
               >
                 <Reveal>
-                  <ParallaxImage src={s.image} alt={s.alt} className="aspect-[4/3] w-full" />
+                  <ParallaxImage src={s.image} alt={s.alt} className="isolate aspect-[4/3] w-full rounded-[1.5rem] lg:rounded-[2rem]" />
                 </Reveal>
-                <Reveal delay={100}>
-                  <div className="flex h-12 w-12 items-center justify-center bg-ink">
+                <Reveal delay={100} className="px-4 py-6 sm:px-7 lg:px-6">
+                  <div className="flex h-12 w-12 items-center justify-center rounded-full bg-ink">
                     <s.icon className="h-5 w-5 text-white" strokeWidth={2} />
                   </div>
-                  <h3 className="mt-6 font-display text-2xl font-bold text-ink sm:text-3xl">
+                  <h3 className="mt-6 font-display text-2xl font-medium text-ink sm:text-3xl">
                     {s.title}
                   </h3>
                   <p className="mt-4 text-base leading-relaxed text-charcoal/75">{s.text}</p>
                   <Link
                     to="/contact"
-                    className="mt-7 inline-flex items-center gap-2 border-2 border-ink px-6 py-3 font-display text-sm font-semibold uppercase tracking-wide text-ink transition-all duration-200 hover:bg-ink hover:text-white"
+                    className="mt-7 inline-flex items-center gap-2 rounded-full border border-ink px-7 py-3 font-display text-sm font-medium text-ink transition-all duration-200 hover:bg-ink hover:text-white"
                   >
                     Request a Consultation <ChevronRight className="h-4 w-4" />
                   </Link>
@@ -130,30 +130,32 @@ export default function Construction() {
       </section>
 
       {/* Banner */}
-      <section className="relative overflow-hidden">
+      <section className="bg-white px-3 py-3 sm:px-6 sm:py-6">
+        <div className="relative isolate mx-auto max-w-[90rem] overflow-hidden rounded-[2rem] lg:rounded-[2.5rem]">
         <ParallaxImage
           src="/images/construction-industrial.jpg"
           alt="Aerial view of an industrial construction site with cranes and unfinished buildings."
-          className="h-[50vh] w-full"
+          className="h-[60vh] min-h-[22rem] w-full"
           speed={0.35}
         />
         <div className="absolute inset-0 flex items-center justify-center bg-ink/55">
           <Reveal className="px-4 text-center">
-            <p className="font-display text-2xl font-bold text-white sm:text-3xl lg:text-4xl">
+            <p className="mx-auto max-w-3xl font-display text-3xl font-medium leading-tight text-white sm:text-4xl lg:text-5xl">
               See the Whole Site. See the Whole Picture.
             </p>
           </Reveal>
         </div>
+        </div>
       </section>
 
       {/* FAQ */}
-      <section className="bg-mist py-20 lg:py-28">
+      <section className="bg-mist py-20 lg:py-32">
         <div className="mx-auto max-w-3xl px-4 sm:px-6">
           <Reveal className="mb-12 text-center">
-            <p className="mb-4 text-xs font-semibold uppercase tracking-[0.3em] text-charcoal/60">
+            <p className="mb-5 inline-block rounded-full border border-silver bg-white px-4 py-1.5 text-xs font-medium text-charcoal/70">
               FAQ
             </p>
-            <h2 className="font-display text-3xl font-bold text-ink sm:text-4xl">
+            <h2 className="font-display text-3xl font-medium leading-tight text-ink sm:text-4xl lg:text-5xl">
               Construction Drone Service Questions
             </h2>
           </Reveal>

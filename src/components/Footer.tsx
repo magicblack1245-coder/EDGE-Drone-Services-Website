@@ -4,13 +4,13 @@ import { BUSINESS, NAV_LINKS, Logo } from '@/data/business';
 
 export default function Footer() {
   return (
-    <footer className="relative bg-ink text-white">
+    <footer className="relative mx-3 mb-3 overflow-hidden rounded-[30px] bg-ink text-white sm:mx-5 lg:mx-6">
       <div className="tech-grid absolute inset-0 opacity-30" />
       <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-1">
             <div className="inline-block bg-ink p-2">
-              <Logo className="h-16 w-auto" />
+              <Logo className="h-24 w-24" />
             </div>
             <p className="mt-6 max-w-xs text-sm leading-relaxed text-silver/80">
               Precision drone services for agriculture and construction throughout Colorado and
@@ -111,7 +111,7 @@ export default function Footer() {
           <p className="text-center text-sm text-silver/60">
             &copy; 2026 EDGE Drone Services, LLC. All Rights Reserved.
           </p>
-          <p className="mt-3 text-center text-xs text-silver/40">
+          <p className="mt-3 text-center text-xs text-silver/70">
             Made By{' '}
             <a
               href="https://vizentrasolutions.com/"

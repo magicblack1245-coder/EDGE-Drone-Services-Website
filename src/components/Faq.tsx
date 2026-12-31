@@ -55,7 +55,7 @@ export default function Faq({ items, dark = false }: { items: FaqItem[]; dark?: 
               >
                 <span className="font-display text-base font-semibold sm:text-lg">{item.q}</span>
                 <span
-                  className={`flex h-9 w-9 shrink-0 items-center justify-center border transition-all duration-300 ${
+                  className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-full border transition-all duration-300 ${
                     isOpen
                       ? 'rotate-180 border-ink bg-ink text-white'
                       : dark
